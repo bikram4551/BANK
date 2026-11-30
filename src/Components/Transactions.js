@@ -87,7 +87,7 @@ const Transactions = () => {
                                     {
                                         mycards.map((card, index) => {
                                             return (
-                                                <div className='card-1'>
+                                                <div className='card-1' key={index}>
                                                     <div className='row'>
                                                         <div><div className="bal">Balance</div>
                                                             <div className='rupya' >{card.balance}</div></div>
@@ -117,7 +117,7 @@ const Transactions = () => {
                                     {
                                         mycards1.map((card, index) => {
                                             return (
-                                                <div className='card-2'>
+                                                <div className='card-2' key={index}>
                                                     <div className='row-1'>
                                                         <div><div className="bal-1">Balance</div>
                                                             <div className='rupya-1' >{card.balance}</div></div>
@@ -256,7 +256,8 @@ const Transactions = () => {
                                                                 <td className='th-2'>{emilly.type}</td>
                                                                 <td className='th-2'>{emilly.date}</td>
                                                                 <td className='th-4' >{emilly.amount}</td>
-                                                                <td>  <Button variant="outline-primary">Download</Button>
+                                                                <td> 
+                                                                     <Button variant="outline-primary">Download</Button>
                                                                 </td>
                                                             </tr>
                                                         )
