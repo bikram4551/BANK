@@ -269,6 +269,7 @@ const Transactions = () => {
                                     </div>
                                 </Tab>
                                 <Tab eventKey="profile" title="Profile">
+                                    
                                 </Tab>
                                 <Tab eventKey="contact" title="Contact" disabled>
                                 </Tab>
