@@ -328,6 +328,7 @@ const Loans = () => {
                                         })
                                     }
                                 </tbody>
+                                
                             </Table>
                         </div>
                     </Col>
