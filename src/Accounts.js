@@ -87,7 +87,8 @@ const Accounts = () => (
                                 <div className='row-102'>
                                     <div className='img-102'>  <img src="moblie.png" alt='' /> </div>
 
-                                    <div> <div className='moblieservice'> Moblie Service </div>
+                                    <div>
+                                        <div className='moblieservice'> Moblie Service </div>
                                         <div>25 Jun 2025 </div>
                                     </div>
                                     <div className='service'>Service</div>
@@ -99,7 +100,8 @@ const Accounts = () => (
                                 <div className='row-102'>
                                     <div className='img-102'>  <img src="emilly.png" alt='' /> </div>
 
-                                    <div> <div className='Emilly'>Emilly wilson </div>
+                                    <div>
+                                        <div className='Emilly'>Emilly wilson </div>
                                         <div>25 Jun 2025 </div>
                                     </div>
                                     <div className='transfer'>Transfer</div>
@@ -131,17 +133,20 @@ const Accounts = () => (
                                             return (
                                                 <div className='card-120' key={index}>
                                                     <div className='row-120'>
-                                                        <div><div className='balance-120'>Balance</div>
+                                                        <div>
+                                                            <div className='balance-120'>Balance</div>
                                                             <div className='rupya-120' >{card.balance}</div></div>
                                                         <div className='chip-120'>
                                                         </div>
                                                     </div>
                                                     <div className='row1-120'>
-                                                        <div><div className='holder-120'>CARD HOLDER</div>
+                                                        <div>
+                                                            <div className='holder-120'>CARD HOLDER</div>
                                                             <div className='eddy'>{card.cardHolder}</div>
                                                         </div>
 
-                                                        <div><div className='valid-120'>VALID</div>
+                                                        <div>
+                                                            <div className='valid-120'>VALID</div>
                                                             <div className='no-120'>{card.valid}</div>
                                                         </div>
                                                     </div>
@@ -167,7 +172,7 @@ const Accounts = () => (
                         <Row>
                             <Col>
                                 <div className='Debit_Credit_Overviews-box'>
-                                    
+
                                 </div>
                             </Col>
                         </Row>
@@ -179,7 +184,7 @@ const Accounts = () => (
                         <Row>
                             <Col>
                                 <div className='Invoice_Sent_box'>
-                                    
+
                                 </div>
                             </Col>
                         </Row>
