@@ -53,7 +53,8 @@ const Accounts = () => (
                         <div className='row-101'>
                             <div className='img-101'>  <img src="totalsaving.png" alt='' /> </div>
 
-                            <div> <div className='income-101'>total saving</div>
+                            <div>
+                                 <div className='income-101'>total saving</div>
                                 <div className='paisa-101' >$7,920</div>
                             </div>
 
@@ -86,7 +87,6 @@ const Accounts = () => (
 
                                 <div className='row-102'>
                                     <div className='img-102'>  <img src="moblie.png" alt='' /> </div>
-
                                     <div>
                                         <div className='moblieservice'> Moblie Service </div>
                                         <div>25 Jun 2025 </div>
