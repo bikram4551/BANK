@@ -447,6 +447,7 @@
     margin-top: 30px;
     margin-left: 30px;
     overflow-x: auto;
+    padding-bottom: 20px;
 
 }
 
@@ -482,22 +483,6 @@
 
 .moblieservice {
     font-weight: bold;
-}
-
-.service {
-}
-
-.number-103 {
-}
-
-.Emilly {
-    font-weight: bold;
-}
-
-.transfer {
-}
-
-.number-104 {
 }
 
 .completed {
@@ -1455,4 +1440,19 @@
 .table {
     width: 100%;
 }
+
+.Debit_Credit_Overviews{
+    padding: 10px;
+    margin: 5px;
+}
+.Invoice_Sent{
+    padding: 15px;
+}
+
+.Debit_Credit_Overviews-box{
+    width: 100%;
+    background: white;
+}
+
+
 

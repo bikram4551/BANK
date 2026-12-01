@@ -16,7 +16,7 @@ const Accounts = () => (
                 <Col md={3}>
                     <div className='card-101'>
                         <div className='row-101'>
-                            <div className='img-101'>  <img src="paisa.png" alt=''/> </div>
+                            <div className='img-101'>  <img src="paisa.png" alt='' /> </div>
                             <div> <div className='income-101'>My Balance</div>
                                 <div className='paisa-101' >$12,750</div>
                             </div>
@@ -26,7 +26,7 @@ const Accounts = () => (
                 <Col md={3}>
                     <div className='card-101'>
                         <div className='row-101'>
-                            <div className='img-101'>  <img src="hand.png.png"  alt=''/>  </div>
+                            <div className='img-101'>  <img src="hand.png.png" alt='' />  </div>
 
                             <div> <div className='income-101'>Income</div>
                                 <div className='paisa-101' >$5,600</div>
@@ -39,7 +39,7 @@ const Accounts = () => (
                 <Col md={3}>
                     <div className='card-101'>
                         <div className='row-101'>
-                            <div className='img-101'>  <img src="expense.png" alt=''/> </div>
+                            <div className='img-101'>  <img src="expense.png" alt='' /> </div>
 
                             <div> <div className='income-101'>Expense</div>
                                 <div className='paisa-101' >3,460</div>
@@ -51,7 +51,7 @@ const Accounts = () => (
                 <Col md={3}>
                     <div className='card-101'>
                         <div className='row-101'>
-                            <div className='img-101'>  <img src="totalsaving.png" alt=''/> </div>
+                            <div className='img-101'>  <img src="totalsaving.png" alt='' /> </div>
 
                             <div> <div className='income-101'>total saving</div>
                                 <div className='paisa-101' >$7,920</div>
@@ -97,7 +97,7 @@ const Accounts = () => (
 
                                 </div>
                                 <div className='row-102'>
-                                    <div className='img-102'>  <img src="emilly.png" alt=''/> </div>
+                                    <div className='img-102'>  <img src="emilly.png" alt='' /> </div>
 
                                     <div> <div className='Emilly'>Emilly wilson </div>
                                         <div>25 Jun 2025 </div>
@@ -159,7 +159,32 @@ const Accounts = () => (
                     </Row>
 
                 </Col>
+            </Row>
+            <Row>
+                <Col md={8}>
+                    <div className='Debit_Credit_Overviews '>
+                        <h5>Debit & Credit Overviews </h5>
+                        <Row>
+                            <Col>
+                                <div className='Debit_Credit_Overviews-box'>
 
+                                </div>
+                            </Col>
+                        </Row>
+                    </div>
+                </Col>
+                <Col md={4}>
+                    <div className='Invoice_Sent'>
+                        <h5>Invoices Sent </h5>
+                        <Row>
+                            <Col>
+                                <div className='Invoice_Sent_box'>
+                                    
+                                </div>
+                            </Col>
+                        </Row>
+                    </div>
+                </Col>
             </Row>
 
         </Container>
