@@ -167,7 +167,7 @@ const Accounts = () => (
                         <Row>
                             <Col>
                                 <div className='Debit_Credit_Overviews-box'>
-
+                                    
                                 </div>
                             </Col>
                         </Row>
