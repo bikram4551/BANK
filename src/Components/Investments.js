@@ -43,7 +43,9 @@ const Investments = () => {
                 <Row>
                     <Col md={6}>
                         <div className='Yearly'><h5>Yearly Total Investment</h5></div>
-                        <div className='box1'></div>
+                        <div className='box1'>
+                            
+                        </div>
                     </Col>
                     <Col md={6}>
                         <div className='Yearly'><h5>Monthly Revenue</h5></div>
