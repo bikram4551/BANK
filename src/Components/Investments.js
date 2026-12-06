@@ -41,6 +41,7 @@ const data = [
         amt: 2400,
     },
 ];
+
 const Investments = () => {
     return (
         <div className='Dashboardarea' >
@@ -89,8 +90,8 @@ const Investments = () => {
                                 <CartesianGrid strokeDasharray="5 5" />
                                 <XAxis dataKey="name" />
                                 <YAxis width="auto" />
-                                <Line type="monotone" dataKey="uv"  stroke="#ff9800"/>
-                                <Line type="monotone" dataKey="pv" stroke="#4f46e5"/>
+                                <Line type="monotone" dataKey="uv" stroke="#ff9800" />
+                                <Line type="monotone" dataKey="pv" stroke="#4f46e5" />
                                 <Legend position="insideTopRight" offset={20} />
                                 <RechartsDevtools />
                             </LineChart>
@@ -98,7 +99,16 @@ const Investments = () => {
                     </Col>
                     <Col md={6}>
                         <div className='Yearly'><h5>Monthly Revenue</h5></div>
-                        <div className='box1'></div>
+                        <div className='box1'>
+                            <LineChart style={{ width: '100%', aspectRatio: 1.618 }} responsive data={data}>
+                                <CartesianGrid strokeDasharray="5 5" />
+                                <XAxis dataKey="name" />
+                                <YAxis width="auto" />
+                                <Line type="monotone" dataKey="pv" stroke="#4f46e5" />
+                                <Legend position="insideTopRight" offset={20} />
+                                <RechartsDevtools />
+                            </LineChart>
+                        </div>
                     </Col>
                 </Row>
                 <Row>
@@ -252,6 +262,6 @@ export default Investments
 
 
 
-// #endregion
+
 
 

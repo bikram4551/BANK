@@ -1,9 +1,11 @@
 import { Col, Container, Row } from 'react-bootstrap'
-
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'recharts';
+import { generateMockData, RechartsDevtools } from '@recharts/devtools';
 
 
 const Dashboard = () => {
 
+    const data = generateMockData(6, 823);
 
     const mycards = [
         {
@@ -107,14 +109,14 @@ const Dashboard = () => {
                             </div>
                             <div className='card-3'>
                                 <div className='row1-2'>
-                                    <div className='deposit-img'> <img src="deposit.png" alt='deposit'/> </div>
+                                    <div className='deposit-img'> <img src="deposit.png" alt='deposit' /> </div>
                                     <div> <div className='deposit-tittle'>Deposit from my card</div>
                                         <div className='jan'>28 january 2021</div>
                                     </div>
                                     <div className='rupess'>-$850</div>
                                 </div>
                                 <div className='row3-3'>
-                                    <div className='jemi-img'> <img src="paypal.png" alt=''/> </div>
+                                    <div className='jemi-img'> <img src="paypal.png" alt='' /> </div>
                                     <div> <div className='paypal-tittle'>Deposit from my card</div>
                                         <div className='jan1'>25 january 2021</div>
                                     </div>
@@ -122,12 +124,41 @@ const Dashboard = () => {
                                 </div>
 
                                 <div className='row2-2'>
-                                    <div className='paypal-img'> <img src="jemi.png" alt=''/> </div>
+                                    <div className='paypal-img'> <img src="jemi.png" alt='' /> </div>
                                     <div> <div className='jemi-tittle'>Deposit from my card</div>
                                         <div className='jan1'>21 january 2021</div>
                                     </div>
                                     <div className='jemirupess-1'>+$5,500</div>
                                 </div>
+                            </div>
+                        </div>
+                    </Col>
+                </Row>
+                <Row>
+                    <Col md={8}>
+                        <div className='weekly-Activity'>
+                            <h5> Weekly Activity </h5>
+                            <div className=' Weekly-Activity-box '>
+                                <BarChart
+                                    style={{ width: '100%', maxHeight: '70vh', aspectRatio: 1.618 }}
+                                    responsive
+                                    data={data}
+                                    margin={{
+                                        top: 5,
+                                        right: 0,
+                                        left: 0,
+                                        bottom: 5,
+                                    }}
+                                >
+                                    <CartesianGrid />
+                                    <XAxis dataKey="label" />
+                                    <YAxis width="auto" />
+                                    <Tooltip />
+                                    <Legend />
+                                    <Bar dataKey="x" radius={[10, 10, 0, 0]} fill="blue" />
+                                    <Bar dataKey="y" radius={[10, 10, 0, 0]} />
+                                    <RechartsDevtools />
+                                </BarChart>
                             </div>
                         </div>
                     </Col>
