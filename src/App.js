@@ -17,6 +17,7 @@ import Forget from './Components/Forget';
 import AddBalance from './Components/AddBalance';
 import Withdraw from './Components/Withdraw';
 import { useTheme } from "./useTheme";
+import Graphs from './Components/Graphs';
 
 
 
@@ -107,6 +108,7 @@ function App() {
               <Route path='/Forget' element={<Forget />} />
               <Route path='/AddBalance' element={<AddBalance />} />
               <Route path='/Withdraw' element={<Withdraw />} />
+              <Route path='/Graphs' element={<Graphs />} />
             </Routes>
           </Col>
         </Row>
