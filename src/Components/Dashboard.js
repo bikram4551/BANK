@@ -3,9 +3,15 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'rec
 import { generateMockData, RechartsDevtools } from '@recharts/devtools';
 
 
+
+
 const Dashboard = () => {
 
     const data = generateMockData(6, 823);
+
+
+
+   
 
     const mycards = [
         {
@@ -41,7 +47,7 @@ const Dashboard = () => {
                                     {
                                         mycards.map((card, index) => {
                                             return (
-                                                <div className='card-1'>
+                                                <div className='card-1' key={index}>
                                                     <div className='row'>
                                                         <div>
                                                             <div className="bal">Balance</div>
@@ -73,7 +79,7 @@ const Dashboard = () => {
                                     {
                                         mycards1.map((card, index) => {
                                             return (
-                                                <div className='card-2'>
+                                                <div className='card-2' key={index}>
                                                     <div className='row'>
                                                         <div><div className="bal-1">Balance</div>
                                                             <div className='rupya-1' >{card.balance}</div></div>
@@ -159,6 +165,14 @@ const Dashboard = () => {
                                     <Bar dataKey="y" radius={[10, 10, 0, 0]} />
                                     <RechartsDevtools />
                                 </BarChart>
+                            </div>
+                        </div>
+                    </Col>
+                    <Col md={4}>
+                        <div className='Expense-statistic'>
+                            <h5>Expense Statistic</h5>
+                            <div className='Expense-statistic-box'>
+                                
                             </div>
                         </div>
                     </Col>

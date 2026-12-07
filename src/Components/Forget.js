@@ -13,6 +13,7 @@ const Forget = () => {
           initialValues={{
             email: '',
           }}
+          
           validationSchema={SignupSchema}
           onSubmit={values => {
             // same shape as initial values

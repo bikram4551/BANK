@@ -1441,26 +1441,38 @@
     width: 100%;
 }
 
-.Debit_Credit_Overviews{
+.Debit_Credit_Overviews {
     padding: 10px;
     margin: 5px;
 }
-.Invoice_Sent{
+
+.Invoice_Sent {
     padding: 15px;
 }
 
-.Debit_Credit_Overviews-box{
+.Debit_Credit_Overviews-box {
     width: 100%;
     background: white;
 }
 
 
-.weekly-Activity{
+.weekly-Activity {
     margin-top: 15px;
 }
-.Weekly-Activity-box{
+
+.Weekly-Activity-box {
     padding: 10px;
     background: white;
     border-radius: 30px;
 }
 
+.Expense-statistic {
+    margin-top: 15px;
+
+}
+
+.Expense-statistic-box {
+    padding: 10px;
+    background: white;
+    border-radius: 30px;
+}
