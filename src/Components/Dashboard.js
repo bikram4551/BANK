@@ -1,6 +1,7 @@
 import { Col, Container, Row } from 'react-bootstrap'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'recharts';
 import { generateMockData, RechartsDevtools } from '@recharts/devtools';
+import Graphs from './Graphs';
 
 
 
@@ -11,7 +12,8 @@ const Dashboard = () => {
 
 
 
-   
+    
+
 
     const mycards = [
         {
@@ -81,13 +83,15 @@ const Dashboard = () => {
                                             return (
                                                 <div className='card-2' key={index}>
                                                     <div className='row'>
-                                                        <div><div className="bal-1">Balance</div>
+                                                        <div>
+                                                            <div className="bal-1">Balance</div>
                                                             <div className='rupya-1' >{card.balance}</div></div>
                                                         <div className='chip'>
                                                         </div>
                                                     </div>
                                                     <div className='row1'>
-                                                        <div><div className='holder-1'>CARD HOLDER</div>
+                                                        <div>
+                                                            <div className='holder-1'>CARD HOLDER</div>
                                                             <div className='eddy-1'>{card.cardHolder}</div>
                                                         </div>
 
@@ -96,7 +100,8 @@ const Dashboard = () => {
                                                         </div>
                                                     </div>
                                                     <div className='row2'>
-                                                        <div><div className='number-1'>{card.number}</div></div>
+                                                        <div>
+                                                            <div className='number-1'>{card.number}</div></div>
                                                     </div>
                                                 </div>
                                             )
@@ -172,6 +177,16 @@ const Dashboard = () => {
                         <div className='Expense-statistic'>
                             <h5>Expense Statistic</h5>
                             <div className='Expense-statistic-box'>
+                                    <Graphs/>
+                            </div>
+                        </div>
+                    </Col>
+                </Row>
+                <Row>
+                    <Col md={5}>
+                        <div className='quick-transfer'>
+                            <h5>Quick Transfer</h5>
+                            <div className='quick-transfer-box'>
                                 
                             </div>
                         </div>

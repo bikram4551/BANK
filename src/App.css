@@ -1476,3 +1476,13 @@
     background: white;
     border-radius: 30px;
 }
+
+.quick-transfer {
+    margin-top: 15px;
+}
+
+.quick-transfer-box {
+    padding: 10px;
+    background: white;
+    border-radius: 30px;
+}
