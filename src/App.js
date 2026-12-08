@@ -23,7 +23,7 @@ import Graphs from './Components/Graphs';
 
 function App() {
   const { theme, toggleTheme } = useTheme();
-  return (
+  return  (
     <div>
       <Container>
         <Row className='toparea'>
