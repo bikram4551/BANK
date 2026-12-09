@@ -42,12 +42,12 @@ export const data = {
     {
       label: 'Dataset 1',
       data: [250,150,300,200,50,200,200],
-      backgroundColor: 'rgba(57, 191, 60)',
+      backgroundColor: 'rgba(0, 0, 255, 1)',
     },
     {
       label: 'Dataset 2',
       data:  [190,150,300,200,50 ,45 ,280],
-      backgroundColor: 'rgba(237, 227, 225)',
+      backgroundColor: 'rgba(255, 225, 0 , 1)',
     },
   ],
 };

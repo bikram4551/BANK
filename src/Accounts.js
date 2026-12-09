@@ -1,4 +1,5 @@
 import { Container, Row, Col } from 'react-bootstrap'
+import Graph12 from './Components/Graph12'
 
 
 const mycards = [
@@ -172,7 +173,7 @@ const Accounts = () => (
                         <Row>
                             <Col>
                                 <div className='Debit_Credit_Overviews-box'>
-
+                                    <Graph12 />
                                 </div>
                             </Col>
                         </Row>
@@ -184,7 +185,6 @@ const Accounts = () => (
                         <Row>
                             <Col>
                                 <div className='Invoice_Sent_box'>
-
                                 </div>
                             </Col>
                         </Row>

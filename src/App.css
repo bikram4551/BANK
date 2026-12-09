@@ -1452,7 +1452,9 @@
 
 .Debit_Credit_Overviews-box {
     width: 100%;
+    padding: 10px;
     background: white;
+    border-radius: 30px;
 }
 
 

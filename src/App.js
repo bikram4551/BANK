@@ -18,6 +18,7 @@ import AddBalance from './Components/AddBalance';
 import Withdraw from './Components/Withdraw';
 import { useTheme } from "./useTheme";
 import Graphs from './Components/Graphs';
+import Test from './Components/Test';
 
 
 
@@ -87,6 +88,7 @@ function App() {
                     <Nav.Link as={Link} to={'/Forget'}>Forget</Nav.Link>
                     <Nav.Link as={Link} to={'/AddBalance'}>Add Balance</Nav.Link>
                     <Nav.Link as={Link} to={'/Withdraw'}>Withdraw</Nav.Link>
+                    <Nav.Link as={Link} to={'/Test'}>test </Nav.Link>
                   </Nav>
                 </Navbar.Collapse>
               </Container>
@@ -109,6 +111,7 @@ function App() {
               <Route path='/AddBalance' element={<AddBalance />} />
               <Route path='/Withdraw' element={<Withdraw />} />
               <Route path='/Graphs' element={<Graphs />} />
+              <Route path='/Test' element={<Test />} />
             </Routes>
           </Col>
         </Row>
