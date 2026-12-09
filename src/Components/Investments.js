@@ -50,7 +50,7 @@ const Investments = () => {
                     <Col md={4}>
                         <div className='box'>
                             <div className='row-200'>
-                                <div> <img src='total.png' /> </div>
+                                <div> <img src='total.png' alt='' /> </div>
                                 <div>
                                     <div className='total-tittle'>Total Investd Amount</div>
                                     <div className='paisa-200'>$15,000</div>
@@ -61,7 +61,7 @@ const Investments = () => {
                     <Col md={4}>
                         <div className='box-1'>
                             <div className='row-200-1'>
-                                <div> <img src='number.png' /> </div>
+                                <div> <img src='number.png' alt='' /> </div>
                                 <div>
                                     <div className='total-tittle-1'>Number Of Investments</div>
                                     <div className='paisa-200-1'>1,200</div>
@@ -73,7 +73,7 @@ const Investments = () => {
                     <Col md={4}>
                         <div className='box-2'>
                             <div className='row-200-2'>
-                                <div> <img src='rate.png' /> </div>
+                                <div> <img src='rate.png'  alt=''/> </div>
                                 <div>
                                     <div className='total-tittle-2'>Rate of Return</div>
                                     <div className='paisa-200-2'>$15,000</div>
@@ -125,7 +125,7 @@ const Investments = () => {
                                 <div className='xyzbox'>
                                     <Row>
                                         <Col md={2}>
-                                            <img src='apple.png' />
+                                            <img src='apple.png' alt='' />
                                         </Col>
                                         <Col md={4}>
                                             <div>
@@ -155,7 +155,7 @@ const Investments = () => {
 
                                     <Row>
                                         <Col md={2}>
-                                            <img src='google.png' />
+                                            <img src='google.png' alt='' />
                                         </Col>
                                         <Col md={4}>
                                             <div className='apple-tittle'>Apple Store</div>
@@ -180,7 +180,7 @@ const Investments = () => {
                                 <div className='xyzbox'>
                                     <Row>
                                         <Col md={2}>
-                                            <img src='telsa.png' />
+                                            <img src='telsa.png' alt='' />
                                         </Col>
                                         <Col md={4}>
                                             <div className='apple-tittle'>Tesla Motors</div>

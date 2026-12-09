@@ -17,15 +17,17 @@ const Test = () => {
           {
             products.map((product, index) => {
               return (
-                <Col>
+                <Col key={index}>
                   <Card style={{ width: '18rem' }}>
                     <Card.Img variant="top" src={product.image} />
                     <Card.Body>
-                      <Card.Title>Card Title</Card.Title>
+                      <Card.Title>
+                        {product.category}
+                      </Card.Title>
                       <Card.Text>
-                        
+                        {product.title}
                       </Card.Text>
-                      <Button variant="primary"></Button>
+                      <Button variant="primary">views</Button>
                     </Card.Body>
                   </Card>
                 </Col>
@@ -38,4 +40,4 @@ const Test = () => {
   )
 }
 
-export default Testk
+export default Test
