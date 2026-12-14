@@ -144,7 +144,16 @@ const Transactions = () => {
 
                                 </div>
                             </Col>
+                           
                         </Row>
+                    </Col>
+                    <Col md={4}>
+                        <div className='my-expense'>
+                            <h5>My Expense</h5>
+                            <div className='my-expense-box'>
+                                
+                            </div>
+                        </div>
                     </Col>
                 </Row>
                 <Row>
@@ -256,8 +265,8 @@ const Transactions = () => {
                                                                 <td className='th-2'>{emilly.type}</td>
                                                                 <td className='th-2'>{emilly.date}</td>
                                                                 <td className='th-4' >{emilly.amount}</td>
-                                                                <td> 
-                                                                     <Button variant="outline-primary">Download</Button>
+                                                                <td>
+                                                                    <Button variant="outline-primary">Download</Button>
                                                                 </td>
                                                             </tr>
                                                         )
@@ -269,7 +278,7 @@ const Transactions = () => {
                                     </div>
                                 </Tab>
                                 <Tab eventKey="profile" title="Profile">
-                                    
+
                                 </Tab>
                                 <Tab eventKey="contact" title="Contact" disabled>
                                 </Tab>
